@@ -1,0 +1,17 @@
+# User configuration
+# AWS Region
+aws_region  = "ap-southeast-1"
+
+# VPC Configuration
+vpc_cidr     = "10.0.0.0/16"
+project_name = "example-project"
+
+# MySQL RDS Configuration
+test_mysql_allocated_storage     = 20
+test_mysql_max_allocated_storage = 100
+test_mysql_instance_class        = "db.t3.micro"
+test_mysql_db_name               = "exampledb"
+test_mysql_username              = "admin"
+test_mysql_password              = "CHANGE_ME_SECURE_PASSWORD"
+test_mysql_engine_version        = "8.0"
+test_mysql_identifier            = "example-mysql-instance"
